@@ -15,7 +15,7 @@ int multiplication(int a, int b) {
     return a * b;
 }
 
-/* already the bug is fixed*/
+/* already the bug is fixed for the issue 2*/
 float division(int a, int b) {
     if (b == 0) {
         printf("Erreur : Division par zero impossible !\n");
