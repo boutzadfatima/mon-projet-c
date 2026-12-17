@@ -3,7 +3,8 @@
 #include "operations.h"
 
 int addition(int a, int b) {
-    return a + b;
+    printf("Addition depuis conflict-branche B\n");
+    return a + b + 1;
 }
 
 int soustraction(int a, int b) {
