@@ -34,5 +34,7 @@ int main() {
     printf("Nouvelles valeurs : x = %d, y = %d\n", x, y);
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
 
+    printf("Multiplication : %d * %d = %d\n", x, y, multiplication(x, y));
+
     return 0;
 }
