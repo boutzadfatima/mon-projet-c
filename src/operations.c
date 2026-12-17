@@ -3,6 +3,7 @@
 #include "operations.h"
 
 int addition(int a, int b) {
+    printf("Addition depuis conflict-branche\n");
     return a + b;
 }
 
