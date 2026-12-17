@@ -36,5 +36,11 @@ int main() {
 
     printf("Multiplication : %d * %d = %d\n", x, y, multiplication(x, y));
 
+    printf("\n--- Test de puissance ---\n");
+
+    printf("2^3 = %d\n", puissance(2, 3));
+    printf("5^2 = %d\n", puissance(5, 2));
+    printf("3^4 = %d\n", puissance(3, 4));
+
     return 0;
 }
