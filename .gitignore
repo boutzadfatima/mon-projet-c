@@ -1,0 +1,14 @@
+# Fichiers compiles
+*.o
+*.exe
+calculatrice
+# Dossiers de build
+build/
+dist/
+6
+# Fichiers d ’ environnement
+.env
+# editeurs
+.vscode /
+.idea /
+*.swp
